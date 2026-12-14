@@ -29,7 +29,7 @@ Featured examples:
 
 | Project | Description | ★ |
 |---|---|---|
-| [tg_content_factory](https://github.com/axisrow/tg_content_factory) | Collect Telegram messages and search across channels from the command line | 43 |
+| [tg_content_factory](https://github.com/axisrow/tg_content_factory) | Collect Telegram messages and search across channels from the command line | 44 |
 | [yandex-direct-mcp-plugin](https://github.com/axisrow/yandex-direct-mcp-plugin) | Ask Claude Code for a Yandex Direct campaign report in plain language | 14 |
 | [hhru](https://github.com/axisrow/hhru) | Job-search automation for hh.ru — vacancies, responses, and resume boosting via Playwright | 35 |
 | [direct-cli](https://github.com/axisrow/direct-cli) | CLI for Yandex.Direct | 6 |
