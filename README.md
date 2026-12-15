@@ -34,7 +34,7 @@ Featured examples:
 | [hhru](https://github.com/axisrow/hhru) | Job-search automation for hh.ru — vacancies, responses, and resume boosting via Playwright | 35 |
 | [direct-cli](https://github.com/axisrow/direct-cli) | CLI for Yandex.Direct | 6 |
 | [claude_code_gmail_plugin](https://github.com/axisrow/claude_code_gmail_plugin) | Gmail plugin for Claude Code | 3 |
-| [gemini-webapi-mcp](https://github.com/axisrow/gemini-webapi-mcp) | Fork of AndyShaman’s Gemini MCP server for chat and image generation | 2 |
+| [gemini-webapi-mcp](https://github.com/axisrow/gemini-webapi-mcp) | Fork of AndyShaman’s Gemini MCP server for chat and image generation | 3 |
 **Agent Tooling**
 
 | Project | Description | ★ |
